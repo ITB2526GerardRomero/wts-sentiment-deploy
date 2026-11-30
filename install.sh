@@ -55,7 +55,6 @@ cd "$INSTALL_DIR"
 
 # 7. Crear archivo de configuración si no existe
 if [ ! -f .env ]; then
-    cp .env.example .env
     chmod 600 .env
     echo "Se ha creado .env. Debes configurar las contraseñas."
 fi
