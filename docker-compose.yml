@@ -23,7 +23,6 @@ services:
   php1:
     build:
       context: .
-      dockerfile: Dockerfile
     image: gerardro/wowtechsecurity-drupal-sentiments:1.0.0
     container_name: wts_test_php1
     hostname: node1
